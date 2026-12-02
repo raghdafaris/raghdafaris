@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/raghda-merry-al-taei-030738120"><img src="https://img.shields.io/badge/LinkedIn-0D3C55?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://raghda-altaei.medium.com"><img src="https://img.shields.io/badge/Medium-0D3C55?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://doi.org/10.1007/978-3-030-33495-6_8"><img src="https://img.shields.io/badge/Publication-Springer%202019-0D3C55?style=flat-square&logo=springer&logoColor=white" alt="Springer publication"/></a>
+  <a href="https://doi.org/10.1007/978-3-030-33495-6_8"><img src="https://img.shields.io/badge/Publication-Springer%202019-0D3C55?style=flat-square&labelColor=0D3C55&logo=springer&logoColor=white" alt="Springer publication"/></a>
   <img src="https://img.shields.io/badge/Edmonton,%20Canada-0D3C55?style=flat-square&logo=googlemaps&logoColor=white" alt="Edmonton, Canada"/>
 </p>
 
