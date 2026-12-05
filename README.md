@@ -18,12 +18,8 @@
   <img src="https://streak-stats.demolab.com/?user=raghdafaris&theme=nightowl&hide_border=true&cache_seconds=86400" alt="raghdafaris's GitHub Streak" width="49%" />
 </p>
 
-<p align="center"><b>Top Languages</b></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/1-Python-0D1117?style=for-the-badge&logo=python&logoColor=white&labelColor=3776AB" alt="1. Python" />
-  <img src="https://img.shields.io/badge/2-SQL-0D1117?style=for-the-badge&labelColor=1F5FA8" alt="2. SQL" />
-  <img src="https://img.shields.io/badge/3-MATLAB-0D1117?style=for-the-badge&logo=mathworks&logoColor=white&labelColor=E16737" alt="3. MATLAB" />
-  <img src="https://img.shields.io/badge/4-R-0D1117?style=for-the-badge&logo=r&logoColor=white&labelColor=276DC3" alt="4. R" />
+  <img src="assets/top-languages.svg" alt="Language stack: Python, SQL, MATLAB, R" />
 </p>
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=raghdafaris&theme=github-dark&mode=dark" alt="Raghda Al-Taei's GitHub Trophies" />

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" role="img" aria-label="Top languages: Python, SQL, MATLAB, R">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="54%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.65"/>
+      <stop offset="58%" stop-color="#58a6ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#39d353" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect x="10" y="10" width="840" height="260" rx="22"/></clipPath>
+    <linearGradient id="barPython" x1="0" x2="1"><stop offset="0%" stop-color="#3776ab"/><stop offset="100%" stop-color="#58a6ff"/></linearGradient>
+    <linearGradient id="barSQL" x1="0" x2="1"><stop offset="0%" stop-color="#1f5fa8"/><stop offset="100%" stop-color="#4f9dde"/></linearGradient>
+    <linearGradient id="barMatlab" x1="0" x2="1"><stop offset="0%" stop-color="#e16737"/><stop offset="100%" stop-color="#f0883e"/></linearGradient>
+    <linearGradient id="barR" x1="0" x2="1"><stop offset="0%" stop-color="#276dc3"/><stop offset="100%" stop-color="#79c0ff"/></linearGradient>
+    <style>
+      .title { font: 700 34px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #e6edf3; }
+      .sub { font: 600 15px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #8b949e; letter-spacing: 0.6px; }
+      .lang { font: 700 17px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #e6edf3; }
+      .tag { font: 700 13px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0.4px; }
+      .grow { animation: grow 1.4s ease-out both; transform-box: fill-box; transform-origin: left center; }
+      .d1 { animation-delay: .1s } .d2 { animation-delay: .25s } .d3 { animation-delay: .4s } .d4 { animation-delay: .55s }
+      @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    </style>
+  </defs>
+
+  <!-- card and background glows -->
+  <rect x="10" y="10" width="840" height="260" rx="22" fill="url(#bg)"/>
+  <g clip-path="url(#card)">
+    <ellipse cx="190" cy="20" rx="210" ry="120" fill="url(#glowBlue)"/>
+    <ellipse cx="760" cy="30" rx="200" ry="110" fill="url(#glowGreen)"/>
+    <ellipse cx="770" cy="270" rx="230" ry="120" fill="url(#glowPurple)"/>
+  </g>
+  <rect x="10" y="10" width="840" height="260" rx="22" fill="none" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="36" y="34" width="788" height="212" rx="20" fill="#0d1117" fill-opacity="0.35" stroke="#58a6ff" stroke-opacity="0.45" stroke-width="1"/>
+
+  <!-- heading -->
+  <text x="56" y="80" class="title">Language Stack</text>
+  <text x="58" y="106" class="sub">Primary working languages</text>
+
+  <!-- rows: dot, name, tag, track, bar -->
+  <g>
+    <circle cx="64" cy="134" r="6" fill="#58a6ff"/>
+    <text x="84" y="140" class="lang">Python</text>
+    <text x="368" y="140" class="tag" fill="#58a6ff" text-anchor="end">PRIMARY</text>
+    <rect x="392" y="128" width="408" height="11" rx="5.5" fill="#30363d"/>
+    <rect x="392" y="128" width="408" height="11" rx="5.5" fill="url(#barPython)" class="grow d1"/>
+  </g>
+  <g>
+    <circle cx="64" cy="164" r="6" fill="#4f9dde"/>
+    <text x="84" y="170" class="lang">SQL</text>
+    <text x="368" y="170" class="tag" fill="#4f9dde" text-anchor="end">DAILY AT WORK</text>
+    <rect x="392" y="158" width="408" height="11" rx="5.5" fill="#30363d"/>
+    <rect x="392" y="158" width="350" height="11" rx="5.5" fill="url(#barSQL)" class="grow d2"/>
+  </g>
+  <g>
+    <circle cx="64" cy="194" r="6" fill="#f0883e"/>
+    <text x="84" y="200" class="lang">MATLAB</text>
+    <text x="368" y="200" class="tag" fill="#f0883e" text-anchor="end">RESEARCH</text>
+    <rect x="392" y="188" width="408" height="11" rx="5.5" fill="#30363d"/>
+    <rect x="392" y="188" width="270" height="11" rx="5.5" fill="url(#barMatlab)" class="grow d3"/>
+  </g>
+  <g>
+    <circle cx="64" cy="224" r="6" fill="#79c0ff"/>
+    <text x="84" y="230" class="lang">R</text>
+    <text x="368" y="230" class="tag" fill="#79c0ff" text-anchor="end">ANALYTICS</text>
+    <rect x="392" y="218" width="408" height="11" rx="5.5" fill="#30363d"/>
+    <rect x="392" y="218" width="210" height="11" rx="5.5" fill="url(#barR)" class="grow d4"/>
+  </g>
+</svg>
